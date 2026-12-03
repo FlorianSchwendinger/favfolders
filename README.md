@@ -16,9 +16,14 @@ The package needs `rstudioapi`. Install it first with `install.packages("rstudio
 
 After installation the *Addins* menu in RStudio offers:
 
-- **Jump to favorite folder** - pick a folder from a menu in the console and jump there.
+- **Jump to favorite folder** - pick a folder and jump there.
 - **Add current directory to favorites** - store the current working directory.
+- **Add favorite folder** - choose any folder in a dialog and store it.
 - **Remove favorite** - pick a folder and remove it from the list.
+
+If `shiny` is installed, picking happens in a small dialog (double click or
+Enter to confirm, Escape to cancel). Otherwise a numbered menu appears in the
+console. Set `options(favfolders.gui = FALSE)` to always use the console menu.
 
 Tip: bind "Jump to favorite folder" to a keyboard shortcut under
 *Tools -> Modify Keyboard Shortcuts*.

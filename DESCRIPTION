@@ -12,5 +12,5 @@ URL: https://github.com/FlorianSchwendinger/favfolders
 BugReports: https://github.com/FlorianSchwendinger/favfolders/issues
 Depends: R (>= 4.0.0)
 Imports: rstudioapi, tools, utils
-Suggests: tinytest
+Suggests: shiny, tinytest
 Encoding: UTF-8
