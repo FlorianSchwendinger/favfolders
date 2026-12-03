@@ -1,0 +1,16 @@
+Package: favfolders
+Type: Package
+Title: Save Favorite Folders and Jump to Them from 'RStudio'
+Version: 0.1.0
+Authors@R: person("Florian", "Schwendinger", email = "FlorianSchwendinger@gmx.at",
+    role = c("aut", "cre"))
+Description: An 'RStudio' addin to save favorite folders and jump between them
+    quickly. Jumping sets the working directory and moves the 'RStudio' Files
+    pane to the chosen folder. Favorites are kept in a plain text file.
+License: MIT + file LICENSE
+URL: https://github.com/FlorianSchwendinger/favfolders
+BugReports: https://github.com/FlorianSchwendinger/favfolders/issues
+Depends: R (>= 4.0.0)
+Imports: rstudioapi, tools, utils
+Suggests: tinytest
+Encoding: UTF-8

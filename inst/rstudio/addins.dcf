@@ -1,0 +1,14 @@
+Name: Jump to favorite folder
+Description: Pick a favorite folder and make it the working directory.
+Binding: addin_jump
+Interactive: false
+
+Name: Add current directory to favorites
+Description: Store the current working directory as a favorite folder.
+Binding: addin_add
+Interactive: false
+
+Name: Remove favorite
+Description: Pick a favorite folder and remove it from the list.
+Binding: addin_remove
+Interactive: false
